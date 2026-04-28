@@ -5,3 +5,6 @@ Banana
 Cherries
 Carrots
 Cereal
+Tea
+Coffee
+Cucumbers
